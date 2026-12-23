@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>动漫男生和修视频_动漫男生修图剪辑教程_二次元角色视频调色技巧</title>
+<meta name="description" content="动漫男生和修视频专注二次元男性角色修图与剪辑教学，分享动漫男生视频调色、角色合成、表情修正与成片修容技巧。">
+<meta name="keywords" content="动漫男生和修视频,动漫男生修图,二次元角色视频剪辑,动漫视频调色,角色合成修容">
+<meta name="author" content="动漫男生和修视频">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.animeboy-fixvideo.example/">
+<meta property="og:title" content="动漫男生和修视频_动漫男生修图剪辑教程_二次元角色视频调色技巧">
+<meta property="og:description" content="动漫男生和修视频专注二次元男性角色修图与剪辑教学，分享动漫男生视频调色、角色合成、表情修正与成片修容技巧。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#16202b;
+  --ink-soft:#43566b;
+  --brand:#2f6df6;
+  --brand-deep:#1b4bc0;
+  --accent:#ff7a59;
+  --accent-soft:#ffe9e2;
+  --mint:#12b39a;
+  --bg:#f5f8fc;
+  --surface:#ffffff;
+  --line:#dde6f2;
+  --shadow:0 10px 30px rgba(22,32,43,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.2rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:#cfe0ff;color:var(--ink)}
+
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* 顶部信息条 */
+.topbar{
+  background:linear-gradient(90deg,#16202b,#22344a);
+  color:#cfe0ff;font-size:.82rem;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;padding:.55rem 0}
+.topbar span{display:inline-flex;align-items:center;gap:.35rem}
+
+/* 头部导航 */
+.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--ink);
+}
+.logo-mark{
+  width:40px;height:40px;flex:0 0 40px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--mint));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,109,246,.35);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:1.4px}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:var(--surface);border-radius:12px;cursor:pointer;color:var(--ink);
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.primary-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.primary-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-weight:600;font-size:.94rem;transition:background .2s,color .2s;
+}
+.primary-nav a:hover,.primary-nav a:focus{background:#eaf1ff;color:var(--brand-deep)}
+.head-cta{
+  display:inline-block;padding:.55rem 1.05rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;
+  box-shadow:0 6px 16px rgba(47,109,246,.28);transition:.2s;
+}
+.head-cta:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(18,179,154,.16),transparent 65%),
+    radial-gradient(700px 380px at 10% 85%,rgba(255,122,89,.14),transparent 62%),
+    linear-gradient(160deg,#eef4ff,#f7fbff 60%,#eefaf7);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.tag{
+  display:inline-flex;align-items:center;padding:.28rem .75rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);font-size:.78rem;color:var(--ink-soft);font-weight:600;
+}
+.tag.accent{background:var(--accent-soft);border-color:#ffcdbf;color:#c2452a}
+h1{font-size:clamp(1.9rem,3.4vw,2.9rem);letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand-deep);background:linear-gradient(transparent 62%,#cfe0ff 62%)}
+.hero-lead{font-size:1.03rem;color:var(--ink-soft);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 .9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:12px;
+  font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,109,246,.3)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#dbe7ff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(22,32,43,.82);color:#fff;
+  padding:.55rem .9rem;border-radius:12px;font-size:.8rem;backdrop-filter:blur(6px);
+}
+.hero-badge b{color:#8fd7c8}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand-deep);background:#e6eeff;padding:.25rem .7rem;border-radius:8px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.45rem,2.4vw,1.95rem)}
+h3{font-size:1.12rem}
+.section-head p{color:var(--ink-soft)}
+
+/* 服务/栏目卡片 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd0f7}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#eaf1ff;font-size:1.2rem;margin-bottom:.85rem;
+}
+.card p{font-size:.93rem;color:var(--ink-soft);margin:0}
+.card ul{font-size:.9rem;color:var(--ink-soft);margin-top:.6rem}
+
+/* 作品/教程筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem;flex:1 1 220px;min-width:200px;
+}
+.search-box input{border:0;outline:none;font:inherit;width:100%;background:transparent;color:var(--ink)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font:inherit;font-weight:600;
+  font-size:.85rem;padding:.42rem .9rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-media{position:relative;background:#e7eefb}
+.work-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.work:hover .work-media img{transform:scale(1.05)}
+.work-cat{
+  position:absolute;top:10px;left:10px;background:rgba(22,32,43,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:8px;
+}
+.work-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1rem;margin:0}
+.work-body p{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1}
+.work-meta{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-soft)}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.25rem .65rem;font:inherit;font-size:.78rem;
+  color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--accent);color:#c2452a}
+.act.on{background:var(--accent-soft);border-color:#ffcdbf;color:#c2452a;font-weight:700}
+.act.liked.on{background:#e8f7f2;border-color:#a9e0d0;color:#0d7f6b}
+.empty{
+  display:none;grid-column:1/-1;text-align:center;padding:2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-soft);background:#fff;
+}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-weight:800;font-size:1.3rem;color:#c6d6f5;
+}
+.step h3{margin:.4rem 0 .5rem;font-size:1.02rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* 知识解析双栏 */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.panel h3{margin-top:0}
+.note-list{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+.note-list li{
+  padding:.85rem 1rem;border-radius:12px;background:var(--bg);border-left:4px solid var(--brand);
+  font-size:.92rem;color:var(--ink-soft);
+}
+.note-list li b{color:var(--ink)}
+.note-list li.mint{border-left-color:var(--mint)}
+.note-list li.warm{border-left-color:var(--accent)}
+
+/* 评论/答疑 */
+.faq-list{display:grid;gap:.8rem}
+.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-btn{
+  width:100%;text-align:left;font:inherit;font-weight:700;color:var(--ink);
+  background:#fff;border:0;padding:1rem 1.1rem;cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-btn:hover{background:#f6f9ff}
+.faq-btn .sign{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-panel{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  border-top:0 solid var(--line);
+}
+.faq-panel p{padding:0 1.1rem 1.05rem;margin:0;font-size:.93rem;color:var(--ink-soft)}
+.faq.open .faq-panel{max-height:340px;border-top-width:1px}
+.faq.open .faq-btn .sign{transform:rotate(45deg)}
+
+/* 订阅/联系 */
+.cta-band{
+  background:linear-gradient(115deg,#16202b,#1e3a63 55%,#155e57);
+  color:#fff;border-radius:24px;padding:2.4rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#c6d6f5;margin-bottom:.6rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font:inherit;outline:none;
+}
+.form-row input::placeholder{color:#b9cbe8}
+.form-row input:focus{border-color:#8fd7c8;background:rgba(255,255,255,.16)}
+.form-msg{font-size:.85rem;color:#8fd7c8;min-height:1.2em;margin-top:.5rem}
+
+/* 页脚 */
+.site-foot{background:#132030;color:#a9bdd6;padding:3rem 0 1.4rem;margin-top:3.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-foot h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-foot a{color:#a9bdd6}
+.site-foot a:hover{color:#8fd7c8}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.82rem;
+}
+
+/* 悬浮按钮 & Toast */
+.floaters{position:fixed;right:16px;bottom:18px;display:grid;gap:.6rem;z-index:70}
+.floater{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-deep);font-size:1.05rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:var(--shadow);transition:.2s;
+}
+.floater:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#16202b;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 2.2rem}
+  .cards,.work-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;padding:1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4%;
+  }
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:.15rem}
+  .primary-nav a{padding:.7rem .8rem}
+  .head-cta{display:none}
+  .cards,.work-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .topbar .wrap{justify-content:flex-start}
+  section{padding:2.4rem 0}
+  h1{font-size:1.7rem}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .floaters{right:10px;bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>🎬 二次元男性角色修图与视频后期</span>
+    <span>📅 更新于 2026年12月</span>
+    <span>🔗 动漫男生和修视频 · 影像创作频道</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="logo" href="#top" aria-label="动漫男生和修视频 首页">
+      <span class="logo-mark">修</span>
+      <span>动漫男生和修视频
+        <small>ANIME BOY FIX VIDEO</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#services">修视频方向</a></li>
+        <li><a href="#works">作品与教程</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#skill">技术解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+    <a class="head-cta" href="#contact">预约修视频</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag accent">二次元角色后期</span>
+          <span class="tag">动漫男生修图</span>
+          <span class="tag">视频调色</span>
+          <span class="tag">角色合成</span>
+        </div>
+        <h1 id="heroTitle">动漫男生和修视频：把二次元少年角色修到<em>画面会呼吸</em></h1>
+        <p class="hero-lead">
+          动漫男生和修视频是一支专注二次元男性角色后期的工作室式团队。我们把「动漫男生修图」与「视频剪辑调色」两条流程合并成一套方法：先让角色的骨骼、发型、眼神与服装层次在单帧里站得住，再把这套视觉标准延伸到镜头运动、节奏与音画关系上。无论是同人短片、角色PV、动态立绘还是舞台应援素材，我们都在意同一件事——角色像真的在呼吸。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品与教程</a>
+          <a class="btn btn-ghost" href="#process">了解制作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6 类</b><span>角色修视频方向</span></div>
+          <div class="stat"><b>128 期</b><span>公开拆解案例</span></div>
+          <div class="stat"><b>4 步</b><span>稳定可复现流程</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/animeboyfix-hero/960/720" alt="动漫男生角色后期修图示例画面，展示二次元少年面部光影与发丝层次" width="960" height="720" loading="eager">
+        <figcaption class="hero-badge">动效帧修 · <b>光比与发丝层次优先</b></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">修视频方向</span>
+        <h2 id="servicesTitle">我们为动漫男生做哪几类修视频工作</h2>
+        <p>不同载体的角色对后期要求并不一样：单帧修图要经得起放大，动态视频要经得起连续播放。以下六个方向覆盖了大部分二次元男生素材的后期需求，每一项都保留「修图思路可追溯到剪辑节奏」的原则。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico">🎭</div>
+          <h3>角色造型修图</h3>
+          <p>针对动漫男生的五官比例、发型走向与服装褶皱做精细修整，修正破面、噪点与重复纹理，让角色在特写镜头下仍然干净。</p>
+          <ul>
+            <li>五官对齐与轮廓统一</li>
+            <li>发丝走向补绘</li>
+            <li>服装材质区分</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico">🎨</div>
+          <h3>视频调色与光比</h3>
+          <p>为角色视频建立统一色温与肤色基准，压住二次元皮肤高光溢出，同时保留情绪场景里的冷暖对比。</p>
+          <ul>
+            <li>肤色保护与高光回收</li>
+            <li>场景色调分级</li>
+            <li>LUT 一致性管理</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico">🫧</div>
+          <h3>角色合成与替换</h3>
+          <p>把动漫男生角色合成到实拍或三维背景中，处理边缘、投影、环境反射与景深，让图层之间没有割裂感。</p>
+          <ul>
+            <li>边缘细修与光线匹配</li>
+            <li>环境色溢色矫正</li>
+            <li>前景遮挡关系</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico">👁️</div>
+          <h3>表情与眼神修正</h3>
+          <p>动漫男生的情绪往往集中在眼睛和眉眼间距。我们逐帧修正眨眼、眼神方向与嘴型，让表情在镜头切换时保持连续。</p>
+          <ul>
+            <li>眨眼节奏重排</li>
+            <li>高光点位置统一</li>
+            <li>嘴角微动补帧</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico">📽️</div>
+          <h3>动态立绘与口型</h3>
+          <p>为男性角色立绘加入呼吸、发丝飘动与轻微视线游移，再配合语音对齐口型，把静态人物变成可上镜的角色。</p>
+          <ul>
+            <li>呼吸与重心微动</li>
+            <li>口型自动对齐校准</li>
+            <li>分层导出便于迭代</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico">⚡</div>
+          <h3>音画节奏剪辑</h3>
+          <p>按情绪曲线剪出镜头长度，用转场、速度曲线和音效落点强化角色的动作节奏，避免二次元素材常见的“平铺感”。</p>
+          <ul>
+            <li>节拍点镜头对齐</li>
+            <li>速度曲线与缓入缓出</li>
+            <li>音效与画面同步</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品与教程</span>
+        <h2 id="worksTitle">动漫男生修视频案例库</h2>
+        <p>以下案例均可按关键词检索与标签筛选。每一条都附有修图要点与视频节奏说明，方便对照自己的素材复现。点击卡片下方的按钮可以点赞或收藏，状态会即时反馈。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="workSearch" placeholder="搜索角色、技法或场景，例如：发丝 / 夜景 / 口型" aria-label="搜索修视频案例">
+        </label>
+        <button class="chip is-active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="修图" type="button">修图</button>
+        <button class="chip" data-cat="调色" type="button">调色</button>
+        <button class="chip" data-cat="合成" type="button">合成</button>
+        <button class="chip" data-cat="动效" type="button">动效</button>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+
+        <article class="work" data-cat="修图" data-keywords="发丝 特写 角色 光影 修图">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/animeboyfix-w1/640/400" alt="动漫男生发丝特写修图前后对比，展示发梢走向与高光层次" width="640" height="400" loading="lazy">
+            <span class="work-cat">修图</span>
+          </div>
+          <div class="work-body">
+            <h3>少年发丝特写：把“糊”修成“丝”</h3>
+            <p>用分层重绘解决发梢粘连，先定高光走向再补中间调，避免整片提亮导致动漫男生头发失去体积。</p>
+            <div class="work-meta">
+              <button class="act like" type="button">👍 <span class="num">36</span></button>
+              <button class="act fav" type="button">⭐ 收藏</button>
+              <button class="act copy" type="button" data-link="#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="调色" data-keywords="夜景 肤色 高光 视频 调色">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/animeboyfix-w2/640/400" alt="动漫男生夜景镜头调色示例，冷蓝环境中保留暖色肤色" width="640" height="400" loading="lazy">
+            <span class="work-cat">调色</span>
+          </div>
+          <div class="work-body">
+            <h3>夜景角色调色：冷背景里的暖肤色</h3>
+            <p>夜景素材最容易让角色脸发青。我们先用肤色范围隔离，再压环境蓝，最后回收高光细节，让角色依旧突出。</p>
+            <div class="work-meta">
+              <button class="act like" type="button">👍 <span class="num">52</span></button>
+              <button class="act fav" type="button">⭐ 收藏</button>
+              <button class="act copy" type="button" data-link="#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="合成" data-keywords="实拍 背景 边缘 投影 合成">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/animeboyfix-w3/640/400" alt="动漫男生角色合成到实拍街道的设计示例，展示边缘与投影处理" width="640" height="400" loading="lazy">
+            <span class="work-cat">合成</span>
+          </div>
+          <div class="work-body">
+            <h3>把动漫男生放进实拍街道</h3>
+            <p>合成难在“接光”。我们先测主光方向，再给角色补环境色和地面接触阴影，最后加一层轻微胶片颗粒统一质感。</p>
+            <div class="work-meta">
+              <button class="act like" type="button">👍 <span class="num">41</span></button>
+              <button class="act fav" type="button">⭐ 收藏</button>
+              <button class="act copy" type="button" data-link="#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="动效" data-keywords="口型 动态立绘 呼吸 动效">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/animeboyfix-w4/640/400" alt="动漫男生动态立绘演示图，展示呼吸起伏与口型对齐" width="640" height="400" loading="lazy">
+            <span class="work-cat">动效</span>
+          </div>
+          <div class="work-body">
+            <h3>动态立绘：呼吸起伏和口型对齐</h3>
+            <p>呼吸不能做成机械上下浮动。我们按肩线与头部轻微错位，再叠一层视线游移，角色立刻有了“在场感”。</p>
+            <div class="work-meta">
+              <button class="act like" type="button">👍 <span class="num">63</span></button>
+              <button class="act fav" type="button">⭐ 收藏</button>
+              <button class="act copy" type="button" data-link="#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="修图" data-keywords="表情 眼神 特写 修图">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/animeboyfix-w5/640/400" alt="动漫男生眼神修正细节图，展示瞳孔高光点与眉眼间距调整" width="640" height="400" loading="lazy">
+            <span class="work-cat">修图</span>
+          </div>
+          <div class="work-body">
+            <h3>眉眼微调：让眼神跟着镜头走</h3>
+            <p>把高光点统一到同一侧，微调眉眼间距，剪掉多余噪点。改动很小，但动漫男生的气质会稳定很多。</p>
+            <div class="work-meta">
+              <button class="act like" type="button">👍 <span class="num">29</span></button>
+              <button class="act fav" type="button">⭐ 收藏</button>
+              <button class="act copy" type="button" data-link="#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="调色" data-keywords="节奏 剪辑 速度曲线 转场 调色">
+          <div class="work-media">
+            <img src="https://picsum.photos/seed/animeboyfix-w6/640/400" alt="动漫男生角色PV剪辑节奏示例，展示镜头切换与速度曲线" width="640" height="400" loading="lazy">
+            <span class="work-cat">调色</span>
+          </div>
+          <div class="work-body">
+            <h3>角色PV剪辑：用速度曲线讲情绪</h3>
+            <p>把关键动作提前两帧，用缓入缓出放大停顿，让观众在角色抬眼的一瞬间被“抓住”。</p>
+            <div class="work-meta">
+              <button class="act like" type="button">👍 <span class="num">47</span></button>
+              <button class="act fav" type="button">⭐ 收藏</button>
+              <button class="act copy" type="button" data-link="#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip">没有找到匹配的案例，试试「发丝」「夜景」「口型」这类关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">制作流程</span>
+        <h2 id="processTitle">四步完成一条动漫男生修视频</h2>
+        <p>流程固定下来，质量才可复现。我们把动漫男生修图与视频修容拆成四个阶段，每个阶段都有明确的交付物和检查清单，减少反复返工。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>素材整理与角色设定</h3>
+          <p>统一素材分辨率、帧率与色空间，确认角色设定稿中的发色、瞳色与服装版本，建立文件名与图层命名规范，避免后续找不到版本。</p>
+        </article>
+        <article class="step">
+          <h3>单帧基准修图</h3>
+          <p>先挑一帧做“黄金帧”，把五官、发丝、材质和光比修到满意，再以它为基准向其他镜头推进，保证同一条视频里角色不走样。</p>
+        </article>
+        <article class="step">
+          <h3>序列调色与合成</h3>
+          <p>套用基准色彩到序列，逐段校正受光变化；涉及背景替换的镜头单独处理边缘、投影与环境反射，避免亮度和景深跳变。</p>
+        </article>
+        <article class="step">
+          <h3>节奏精修与成片输出</h3>
+          <p>按音乐或情绪曲线调整镜头长度和转场，做最终的口型、眨眼检查，再按平台规范输出不同码率的成片与封面帧。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skill" aria-labelledby="skillTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">技术解析</span>
+        <h2 id="skillTitle">动漫男生修视频的五个关键判断</h2>
+        <p>真正影响成片观感的，往往不是某个滤镜参数，而是几处判断顺序。下面这些经验来自长期的动漫男生修图和视频剪辑实践，适合直接抄进检查清单。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>先结构，后质感</h3>
+          <p>很多教程一上来就讲磨皮和锐化，但对动漫男生角色来说，线条结构才是灵魂。轮廓线断了、发丝走向乱了、衣服褶皱不顺着身体，任何材质都不可能好看。因此我们总是先检查结构：脸部外轮廓是否连贯、肩颈比例是否稳定、服装褶皱是否顺着动作方向。结构确认之后，再做材质与光影，返工率会明显下降。</p>
+          <p>在视频里这一点更明显。单帧看起来还行的破面，一旦连续播放就会闪烁。所以在序列上工作时，我们会用低分辨率预览反复播放，专找那些“只有动起来才看得见”的问题。</p>
+          <ul class="note-list">
+            <li><b>结构优先：</b>轮廓、比例、褶皱方向先统一，再谈质感与锐化。</li>
+            <li class="mint"><b>肤色隔离：</b>用肤色范围单独建层，夜景与室内场景都不会把脸调青。</li>
+            <li class="warm"><b>高光回收：</b>动漫皮肤高光极易溢出，提前压住，后期再加回体积感。</li>
+            <li><b>边缘服务透视：</b>边缘细修要和光源方向一致，否则合成会“浮”起来。</li>
+            <li class="mint"><b>节奏优先于炫技：</b>转场效果再花，也不要盖过角色的表情。</li>
+            <li class="warm"><b>版本可回退：</b>每个阶段保留工程快照，改动可追溯、可对比。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>三个常见误区</h3>
+          <p><b>一是“全片统一滤镜”。</b>同一条视频里，角色可能从室内走到街灯下，色温必然变化。统一滤镜会让人物与环境脱节，正确的做法是统一“基准”，再按场景做局部校正。</p>
+          <p><b>二是“过度磨皮”。</b>动漫角色的皮肤本来就应干净，磨皮过了会丢失脖子阴影和颧骨结构，角色会变“贴纸”。我们更愿意用手动修的方式来保留关键阴影。</p>
+          <p><b>三是“忽略声音”。</b>动漫男生修视频不只是画面，脚步、衣料、呼吸这些音效如果对不上动作，画面再精致也会显得假。</p>
+          <p>把这些判断写进检查清单，再配合下面的常见问题解答，绝大多数素材积累都能在第一次输出时达到可用水平。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于动漫男生修视频的高频疑问</h2>
+        <p>点击问题即可展开查看解答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">动漫男生修图的顺序应该怎么排？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>推荐顺序是：先检查结构（轮廓、比例、褶皱），再处理干净度（噪点、破面、重复纹理），接着做光影（高光回收、体积感），最后才是锐化与输出。这个顺序能避免后期反复推翻前面的处理，也方便在序列上保持同一套标准。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">二次元角色放进实拍背景，最容易露馅的地方是什么？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>最常见的三处是接触阴影、环境色溢色和景深关系。角色脚下没有影子、身上没有环境色、边缘比背景还锐，都会立刻显得像贴纸。处理时先定主光方向，再补阴影与溢色，最后让角色边缘的程度贴合背景虚实。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">视频调色时如何保证角色肤色不跑偏？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>把角色肤色单独隔离成一层是关键。先确定一个基准色，所有镜头都向它对标，再逐段校正环境光变化。夜景和室内场景尤其要注意别让脸发青，必要时只对背景做冷调，角色保留暖调。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">动态立绘的呼吸和眨眼频率有没有参考？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>呼吸通常控制在三到四秒一个循环，幅度要小，肩线与头部略有错位会比整体缩放自然。眨眼可以按情绪调整：紧张时更快，安静时更慢，避免机械的固定间隔。口型则优先对齐语音重音，其余部分允许轻微省略。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">新手入门应该先练修图还是先练剪辑？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>建议先练单帧修图，因为一帧修明白了，你就知道动漫男生角色应该长什么样，视频里的判断标准也随之建立。等基准帧稳定后，再进入序列调色与节奏剪辑，进步会更快，也更容易看出自己以前忽略了什么。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#dff6f0">加入我们</span>
+          <h2 id="contactTitle">把你的动漫男生素材交给我们</h2>
+          <p>无论是角色PV、同人短片还是动态立绘，写下你的需求与素材时长，我们会给出修图与剪辑方案建议。每月固定开放少量排期，先到先排。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="contactInput" style="font-size:.88rem;color:#c6d6f5">留下邮箱或联系方式，获取修视频方案</label>
+            <div class="form-row">
+              <input id="contactInput" type="text" name="contact" placeholder="name@example.com 或 QQ / 微信" autocomplete="email">
+              <button class="btn btn-primary" type="submit">提交</button>
+            </div>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>动漫男生和修视频</h4>
+        <p style="font-size:.9rem;margin:0">专注二次元男性角色的修图与视频后期，提供角色造型修图、视频调色、角色合成、动态立绘与节奏剪辑服务。</p>
+      </div>
+      <div>
+        <h4>修视频方向</h4>
+        <ul>
+          <li><a href="#services">角色造型修图</a></li>
+          <li><a href="#services">视频调色与光比</a></li>
+          <li><a href="#services">角色合成与替换</a></li>
+          <li><a href="#services">动态立绘与口型</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#works">案例与作品库</a></li>
+          <li><a href="#process">四步制作流程</a></li>
+          <li><a href="#skill">技术解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li><a href="#contact">预约修视频</a></li>
+          <li><a href="#contact">合作与投稿</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 动漫男生和修视频 · 影像创作与角色后期</span>
+      <span>关键词：动漫男生修图 / 二次元角色视频剪辑 / 动漫视频调色 / 角色合成修容</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button class="floater" id="topBtn" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "动漫男生和修视频",
+      "url": "https://www.animeboy-fixvideo.example/",
+      "description": "动漫男生和修视频专注二次元男性角色修图与剪辑教学，分享动漫男生视频调色、角色合成、表情修正与成片修容技巧。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "动漫男生和修视频",
+      "url": "https://www.animeboy-fixvideo.example/",
+      "description": "二次元男性角色修图与视频后期工作室，提供角色造型修图、视频调色、角色合成与动态立绘服务。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "动漫男生修图的顺序应该怎么排？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先检查结构，再处理干净度，接着做光影，最后才是锐化与输出，这样能避免反复返工。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "二次元角色放进实拍背景，最容易露馅的地方是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "接触阴影、环境色溢色和景深关系是最常见的三处破绽，需要先定主光方向再逐项补足。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "视频调色时如何保证角色肤色不跑偏？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "把角色肤色单独隔离成一层，先确定基准色，再逐段校正环境光变化。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(primaryNav.classList.contains('open')){
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('workSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var cat = w.getAttribute('data-cat');
+      var kw = (w.getAttribute('data-keywords') || '') + ' ' + w.textContent;
+      var catOK = (activeCat === 'all') || (cat === activeCat);
+      var textOK = (!q) || kw.toLowerCase().indexOf(q) > -1;
+      var show = catOK && textOK;
+      w.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-active'); });
+      c.classList.add('is-active');
+      activeCat = c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.work').forEach(function(card){
+    var likeBtn = card.querySelector('.act.like');
+    var favBtn = card.querySelector('.act.fav');
+    var copyBtn = card.querySelector('.act.copy');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var numEl = likeBtn.querySelector('.num');
+        var n = parseInt(numEl.textContent, 10);
+        if(likeBtn.classList.contains('liked')){
+          likeBtn.classList.remove('liked');
+          numEl.textContent = n - 1;
+        }else{
+          likeBtn.classList.add('liked');
+          numEl.textContent = n + 1;
+          toast('已点赞，感谢支持这个动漫男生修视频案例');
+        }
+      });
+    }
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var on = favBtn.classList.toggle('on');
+        favBtn.textContent = on ? '★ 已收藏' : '⭐ 收藏';
+        toast(on ? '已加入收藏夹' : '已取消收藏');
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var link = location.origin + location.pathname + (copyBtn.getAttribute('data-link') || '');
+        function done(){ toast('链接已复制：' + link); }
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(done).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+        }else{
+          var ta = document.createElement('textarea');
+          ta.value = link;
+          document.body.appendChild(ta);
+          ta.select();
+          try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+          document.body.removeChild(ta);
+        }
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var btn = item.querySelector('.faq-btn');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var contactInput = document.getElementById('contactInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (contactInput.value || '').trim();
+    if(v.length < 5){
+      formMsg.style.color = '#ffb3a1';
+      formMsg.textContent = '请填写有效的邮箱或联系方式，至少 5 个字符。';
+      contactInput.focus();
+      return;
+    }
+    formMsg.style.color = '#8fd7c8';
+    formMsg.textContent = '已收到！我们会在 2 个工作日内回复你的动漫男生修视频需求。';
+    toast('提交成功，方案建议将发送到你的联系方式');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 滚动显示回到顶部按钮 */
+  function toggleTop(){ topBtn.style.opacity = window.scrollY > 480 ? '1' : '.45'; }
+  toggleTop();
+  window.addEventListener('scroll', toggleTop, { passive: true });
+})();
+</script>
+</body>
+</html>
