@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马豆影视传媒有限公司_影视制作发行_品牌视频内容服务</title>
+<meta name="description" content="马豆影视传媒有限公司专注影视制作、品牌视频与发行代理，提供宣传片、短片、微纪录片一站式内容服务，助力品牌与城市故事传播。">
+<meta name="keywords" content="马豆影视传媒有限公司,影视制作,品牌视频,宣传片拍摄,发行代理">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d4e89;
+  --brand-2:#0f2f52;
+  --accent:#e2a33c;
+  --ink:#16202c;
+  --muted:#5c6b7c;
+  --line:#dfe6ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(22,32,44,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:120}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--brand-2);font-size:1.06rem;letter-spacing:.5px}
+.logo::before{
+  content:"马";
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#3c7fc4);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;flex:none;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;color:var(--brand-2);font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.main-nav a{color:var(--ink);font-size:.95rem;font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent}
+.main-nav a:hover{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-2),var(--brand) 60%,#2f6aa8);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(226,163,60,.35),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;padding:4.5rem 0 4rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:.2rem 0 1rem;font-weight:800}
+.hero p{color:#dce8f5;font-size:1.02rem;max-width:34rem}
+.badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:.28rem .8rem;border-radius:99px;font-size:.82rem;letter-spacing:.5px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:99px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#22283a}
+.btn-primary:hover{background:#f0b756;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 22px 50px rgba(0,0,0,.32);border:4px solid rgba(255,255,255,.16)}
+
+/* Sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:50rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;color:var(--brand-2)}
+.sec-head p{margin:0;color:var(--muted)}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+
+/* Stats */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2.2rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stats-grid strong{display:block;font-size:1.9rem;color:var(--brand);font-weight:800}
+.stats-grid span{color:var(--muted);font-size:.92rem}
+
+/* Service cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 38px rgba(22,32,44,.15)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.25rem 1.35rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--brand-2)}
+.card-body p{margin:0 0 .9rem;color:var(--muted);font-size:.94rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{background:#eef4fa;color:var(--brand);font-size:.78rem;padding:.18rem .6rem;border-radius:99px}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;flex:1;min-width:14rem;max-width:24rem}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-right:0;
+  border-radius:10px 0 0 10px;font-size:.95rem;background:#fff;
+}
+.search-box button{
+  padding:.65rem 1.1rem;border:1px solid var(--brand);background:var(--brand);color:#fff;
+  border-radius:0 10px 10px 0;cursor:pointer;font-weight:600;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.5rem 1rem;border-radius:99px;cursor:pointer;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-hint{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Project list */
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.project{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  display:grid;grid-template-columns:38% 1fr;overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s;
+}
+.project:hover{transform:translateY(-4px)}
+.project img{height:100%;min-height:11rem;object-fit:cover;width:100%}
+.project-info{padding:1.05rem 1.2rem}
+.project-info h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-2)}
+.project-info p{margin:0 0 .8rem;color:var(--muted);font-size:.9rem}
+.meta{color:#8494a6;font-size:.8rem}
+.actions{display:flex;gap:.6rem;margin-top:.8rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:99px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fdeaea;border-color:#e0736f;color:#c0392b}
+.mini-btn.saved{background:#eaf5ec;border-color:#63b27b;color:#2e7d49}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.85rem);color:var(--brand-2);margin:0 0 1rem}
+.split p{color:var(--muted);margin:0 0 .9rem}
+.timeline{list-style:none;padding:0;margin:1rem 0 0}
+.timeline li{padding-left:1.2rem;position:relative;margin-bottom:.7rem;color:var(--muted);font-size:.94rem}
+.timeline li::before{content:"";position:absolute;left:0;top:.55rem;width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+
+/* Team */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.member{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.1rem;text-align:center;transition:.25s}
+.member:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.member img{width:5.4rem;height:5.4rem;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid #e8f0f8}
+.member h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand-2)}
+.member p{margin:0;color:var(--muted);font-size:.86rem}
+
+/* News */
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.25s}
+.news-item:hover{border-color:#b9d0e6;transform:translateY(-4px)}
+.news-item time{color:var(--accent);font-size:.82rem;font-weight:700}
+.news-item h3{margin:.5rem 0 .5rem;font-size:1rem;color:var(--brand-2)}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* FAQ */
+.accordion{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.acc-item + .acc-item{border-top:1px solid var(--line)}
+.acc-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.25rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-2);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.acc-btn:hover{background:#f7fafd}
+.acc-btn::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:400;transition:.25s}
+.acc-btn[aria-expanded="true"]::after{content:"–"}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.25rem;color:var(--muted);font-size:.93rem}
+.acc-panel.open{max-height:22rem;padding-bottom:1.1rem}
+
+/* CTA band */
+.cta-band{background:linear-gradient(120deg,var(--brand-2),#2f6aa8);color:#fff;border-radius:var(--radius);padding:2.6rem 2rem;text-align:center}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.4rem,2.6vw,2rem)}
+.cta-band p{margin:0 auto 1.5rem;max-width:42rem;color:#dce8f5}
+
+/* Footer */
+.site-footer{background:var(--brand-2);color:#c3d5e8;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+.site-footer p{margin:0 0 .7rem;font-size:.9rem;color:#a9c1d8}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.site-footer a{color:#c3d5e8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2.2rem;padding-top:1.1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.83rem;color:#8ea9c2}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);opacity:0;pointer-events:none;
+  background:var(--brand-2);color:#fff;padding:.75rem 1.4rem;border-radius:99px;font-size:.9rem;
+  z-index:200;transition:.3s;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(15,30,48,.6);display:none;place-items:center;z-index:210;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:var(--radius);padding:1.8rem;max-width:34rem;width:100%;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal-box h2{margin:0 0 .8rem;font-size:1.25rem;color:var(--brand-2)}
+.modal-box p{color:var(--muted);font-size:.94rem}
+.modal-box label{display:block;margin:.9rem 0 .35rem;font-size:.88rem;font-weight:600;color:var(--ink)}
+.modal-box input,.modal-box textarea{width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.93rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+.btn-outline{background:#fff;border:1px solid var(--line);color:var(--muted)}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(29,78,137,.4);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .team{grid-template-columns:repeat(2,1fr)}
+  .news{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);row-gap:1.6rem}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 0}
+  .main-nav a{display:block;padding:.8rem 1.2rem;border-bottom:1px solid var(--line)}
+  .main-nav a:hover{border-bottom-color:var(--line);background:#f5f8fb}
+  .hero-inner{padding:3rem 0}
+  .cards,.projects,.news,.split{grid-template-columns:1fr}
+  .team{grid-template-columns:1fr 1fr}
+  .project{grid-template-columns:1fr}
+  .project img{min-height:12rem;max-height:16rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">马豆影视传媒有限公司</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">核心业务</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#team">主创团队</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">商务合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="badge">影视内容 · 品牌叙事 · 全流程制作</span>
+      <h1>马豆影视传媒有限公司：用影像讲好每一个真实的品牌故事</h1>
+      <p>马豆影视传媒有限公司成立于内容工业快速迭代的年代，专注影视制作、品牌视频、宣传片拍摄与发行代理。我们以导演思维做策划，以工业标准做执行，为城市、企业与文化机构提供从创意孵化到成片交付的一站式影像解决方案。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览代表作品</a>
+        <a class="btn btn-ghost" href="#contact">预约项目沟通</a>
+      </div>
+    </div>
+    <figure class="hero-figure" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=880&q=70" width="880" height="620" alt="马豆影视传媒有限公司摄影棚内的影视拍摄现场">
+    </figure>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap stats-grid">
+    <div><strong>12</strong><span>年影像制作经验</span></div>
+    <div><strong>480+</strong><span>已交付影视项目</span></div>
+    <div><strong>36</strong><span>专业摄剪与后期成员</span></div>
+    <div><strong>120+</strong><span>长期合作品牌客户</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Core Services</span>
+      <h2>核心业务：从策划到发行的影像全链路</h2>
+      <p>马豆影视传媒有限公司将内容生产拆解为可被管理的工序，让每一个影视项目都具备可预期的质量与节奏。以下业务模块可单独委托，也可组合为年度品牌视频服务包。</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="马豆影视传媒有限公司团队在户外进行品牌宣传片拍摄">
+        <div class="card-body">
+          <h3>品牌宣传片拍摄</h3>
+          <p>围绕企业基因与产品价值，完成从脚本策划、分镜设计到实景拍摄的全流程制作。马豆影视传媒有限公司擅长把抽象的业务优势转译为可感知的画面语言，让观众在三分钟内记住品牌。</p>
+          <div class="tags"><span class="tag">企业形象片</span><span class="tag">产品广告</span><span class="tag">TVC</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="后期剪辑师在马豆影视传媒有限公司调色工作站处理影片画面">
+        <div class="card-body">
+          <h3>影视制作与后期</h3>
+          <p>提供剪辑、调色、特效包装、声音设计与混音混录等后期服务。自有后期机房与稳定的协作流程，确保影视制作的每个环节都能追溯、可修改、可复用。</p>
+          <div class="tags"><span class="tag">剪辑调色</span><span class="tag">特效包装</span><span class="tag">声音设计</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="马豆影视传媒有限公司在会议室讨论短片内容分镜脚本">
+        <div class="card-body">
+          <h3>短片与微纪录片</h3>
+          <p>面向人物、非遗、城市记忆与公益主题的短片创作。马豆影视传媒有限公司坚持先做调研再做拍摄，用克制而真诚的镜头，记录那些值得被反复观看的瞬间。</p>
+          <div class="tags"><span class="tag">人物纪实</span><span class="tag">城市影像</span><span class="tag">公益传播</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="马豆影视传媒有限公司对影片内容进行数据化效果分析">
+        <div class="card-body">
+          <h3>发行代理与内容分发</h3>
+          <p>协助客户完成成片的多平台分发、版权登记与传播策略制定。从视频平台到线下展映，马豆影视传媒有限公司让好内容找到合适的观众与渠道。</p>
+          <div class="tags"><span class="tag">版权代理</span><span class="tag">多平台分发</span><span class="tag">展映策划</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="马豆影视传媒有限公司为学员开设影视制作培训课程">
+        <div class="card-body">
+          <h3>影视内容培训</h3>
+          <p>面向企业新媒体团队与影视新人开设实用课程，涵盖镜头语言、脚本写作、剪辑节奏与短视频运营。课程以真实项目为案例，学完即可投入内容生产。</p>
+          <div class="tags"><span class="tag">企业内训</span><span class="tag">镜头语言</span><span class="tag">短视频运营</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="马豆影视传媒有限公司航拍团队在户外取景">
+        <div class="card-body">
+          <h3>航拍与特殊拍摄</h3>
+          <p>配备稳定载具与专业飞手，可执行城市航拍、大型活动记录、水下与微距等特殊拍摄需求。马豆影视传媒有限公司以合规为前提，为影视制作拓宽视觉边界。</p>
+          <div class="tags"><span class="tag">无人机航拍</span><span class="tag">活动记录</span><span class="tag">特殊镜头</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="works" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Selected Works</span>
+      <h2>代表作品：可检索的项目档案</h2>
+      <p>按内容类型筛选或直接输入关键词，查看马豆影视传媒有限公司的近期作品。每部作品均包含创作背景、执行方式与传播表现，方便客户快速了解我们的能力边界。</p>
+    </div>
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="workSearch" placeholder="搜索作品名称或关键词，如：短片、品牌" aria-label="搜索作品">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="filters" role="group" aria-label="作品类型筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="品牌">品牌宣传</button>
+        <button class="filter-btn" data-filter="短片">短片纪实</button>
+        <button class="filter-btn" data-filter="发行">发行代理</button>
+        <button class="filter-btn" data-filter="城市">城市影像</button>
+      </div>
+    </div>
+    <div class="projects" id="projectList">
+      <article class="project" data-cat="品牌" data-title="原点咖啡品牌短片">
+        <img src="https://images.unsplash.com/photo-1511081692775-05d0f180a065?auto=format&fit=crop&w=560&q=70" width="560" height="420" alt="原点咖啡品牌短片中的手工烘焙场景">
+        <div class="project-info">
+          <h3>原点咖啡 · 品牌短片《一杯的距离》</h3>
+          <p>以烘焙师的一天为线索，呈现咖啡豆从产地到杯中的旅程。马豆影视传媒有限公司负责全案策划与拍摄，成片上线首月播放量突破八十万。</p>
+          <span class="meta">品牌宣传 · 2026年9月 · 时长 3'20"</span>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-base="128">♥ 点赞 <span>128</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-cat="短片" data-title="非遗手艺短片">
+        <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?auto=format&fit=crop&w=560&q=70" width="560" height="420" alt="非遗手艺纪录片中匠人打磨木器的特写">
+        <div class="project-info">
+          <h3>微纪录片《手上的时间》</h3>
+          <p>跟拍三位手艺人整整一年，记录他们的取舍与坚持。该片由马豆影视传媒有限公司独立出品，入选多个城市影像展映单元。</p>
+          <span class="meta">短片纪实 · 2026年6月 · 时长 12'05"</span>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-base="96">♥ 点赞 <span>96</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-cat="城市" data-title="城市形象片">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=560&q=70" width="560" height="420" alt="城市形象宣传片中的夜间天际线航拍画面">
+        <div class="project-info">
+          <h3>城市形象片《早安，这座城》</h3>
+          <p>用清晨六点到九点的三个小时，串联城市的多条生活动线。马豆影视传媒有限公司承担航拍与地面双线拍摄，画面节奏明快而克制。</p>
+          <span class="meta">城市影像 · 2026年4月 · 时长 4'40"</span>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-base="214">♥ 点赞 <span>214</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-cat="发行" data-title="独立电影发行代理">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=560&q=70" width="560" height="420" alt="独立电影放映现场观众在银幕前观看影片">
+        <div class="project-info">
+          <h3>独立电影《潮汐线》发行代理</h3>
+          <p>马豆影视传媒有限公司为该片提供版权整理、平台对接与线下点映策划，帮助影片在多个城市完成二十余场主题放映。</p>
+          <span class="meta">发行代理 · 2026年2月 · 院线及平台</span>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-base="73">♥ 点赞 <span>73</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-cat="品牌" data-title="科技企业年度片">
+        <img src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=560&q=70" width="560" height="420" alt="科技企业年度宣传片中的研发实验室镜头">
+        <div class="project-info">
+          <h3>科技企业年度宣传片《下一站研发》</h3>
+          <p>以研发中心的日常为叙事主体，弱化解说多用现场声。马豆影视传媒有限公司在两周内完成三地拍摄，交付中英双语版本。</p>
+          <span class="meta">品牌宣传 · 2025年12月 · 时长 5'10"</span>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-base="165">♥ 点赞 <span>165</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-cat="短片" data-title="公益主题短片">
+        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=560&q=70" width="560" height="420" alt="公益短片拍摄现场志愿者与老人交谈的画面">
+        <div class="project-info">
+          <h3>公益短片《陪你看完这一集》</h3>
+          <p>关注社区独居老人的日常，用极简的镜头语言完成情感表达。马豆影视传媒有限公司提供免费策划支持，成片用于公益机构年度传播。</p>
+          <span class="meta">短片纪实 · 2025年10月 · 时长 6'30"</span>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-base="189">♥ 点赞 <span>189</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-hint" id="emptyHint">没有找到匹配的作品，请尝试更换关键词或切换筛选类型。</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <figure style="margin:0">
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=760&q=70" width="760" height="540" alt="马豆影视传媒有限公司开放式办公空间与创作讨论区">
+    </figure>
+    <div>
+      <span class="eyebrow">About Madou</span>
+      <h2>关于马豆影视传媒有限公司</h2>
+      <p>马豆影视传媒有限公司是一家以内容为核心的影视制作机构，团队由导演、摄影、剪辑、调色、声音与制片人员组成。我们相信影像的价值不在于场面大小，而在于是否准确地说出了委托方真正想表达的东西。</p>
+      <p>在项目启动阶段，马豆影视传媒有限公司会先与客户共同确认传播目标与受众画像，再反向推导片长、节奏与镜头语言。这种创作方式让我们在预算可控的前提下，依然能保证成片的完成度与辨识度。</p>
+      <ul class="timeline">
+        <li>2015年，团队以短片创作为起点，完成第一部城市题材作品。</li>
+        <li>2018年，成立马豆影视传媒有限公司，正式承接商业宣传片业务。</li>
+        <li>2021年，组建独立后期部门，具备调色与声音设计能力。</li>
+        <li>2024年，开设发行代理业务，帮助作品走向更多平台。</li>
+        <li>2026年，发布年度品牌视频服务包，服务长期合作客户。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="team" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our Team</span>
+      <h2>主创团队：让专业的人做专业的事</h2>
+      <p>马豆影视传媒有限公司采用项目制协作，每个项目由一位总导演牵头，搭配摄影、剪辑与制片，责任清晰、沟通直接。</p>
+    </div>
+    <div class="team">
+      <article class="member">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&q=70" width="240" height="240" alt="马豆影视传媒有限公司总导演陈牧">
+        <h3>陈牧</h3>
+        <p>总导演 · 擅长品牌叙事与人物采访</p>
+      </article>
+      <article class="member">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&q=70" width="240" height="240" alt="马豆影视传媒有限公司制片人林知夏">
+        <h3>林知夏</h3>
+        <p>制片人 · 统筹档期、预算与现场执行</p>
+      </article>
+      <article class="member">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=240&q=70" width="240" height="240" alt="马豆影视传媒有限公司摄影指导周屿">
+        <h3>周屿</h3>
+        <p>摄影指导 · 擅长自然光与航拍镜头</p>
+      </article>
+      <article class="member">
+        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=240&q=70" width="240" height="240" alt="马豆影视传媒有限公司后期总监苏禾">
+        <h3>苏禾</h3>
+        <p>后期总监 · 负责剪辑结构与调色风格</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Journal</span>
+      <h2>行业动态与制作手记</h2>
+      <p>来自马豆影视传媒有限公司一线制作的观察与思考，也分享我们对影视内容行业的判断。</p>
+    </div>
+    <div class="news">
+      <article class="news-item">
+        <time datetime="2026-11-18">2026年11月18日</time>
+        <h3>品牌视频正在变短，但叙事不能变浅</h3>
+        <p>越来越多客户要求三分钟以内的成片，我们反而更重视开头十五秒的信息密度。马豆影视传媒有限公司在新项目中尝试用单一场景完成完整叙事，减少转场而增加细节。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-10-06">2026年10月6日</time>
+        <h3>城市影像的拍摄窗口只有清晨与黄昏</h3>
+        <p>在多个城市影像项目中，马豆影视传媒有限公司把主要镜头集中在日出后与日落前的两小时。光线柔和、行人不密，更有利于捕捉真实的生活气息。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-08-22">2026年8月22日</time>
+        <h3>小微企业如何用好一部宣传片</h3>
+        <p>预算有限时，与其追求宏大场面，不如把镜头对准真实工作现场。马豆影视传媒有限公司建议优先保证采访质量与声音干净，这两点决定成片的可信度。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-07-11">2026年7月11日</time>
+        <h3>后期调色的第一原则是统一，而非浓烈</h3>
+        <p>不同拍摄日的色温差异往往比想象中明显。马豆影视传媒有限公司在后期阶段会先做基础匹配，再确定风格，避免风格化处理掩盖叙事重点。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-05-29">2026年5月29日</time>
+        <h3>发行代理不只是上传视频</h3>
+        <p>一部作品能走多远，取决于物料是否齐全、版权是否清晰、节奏是否匹配平台。马豆影视传媒有限公司为合作影片提供前期整理建议，让发行环节少走弯路。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-03-15">2026年3月15日</time>
+        <h3>纪录片调研的三次现场走访</h3>
+        <p>在拍摄纪实类短片前，马豆影视传媒有限公司通常安排三次不带设备的走访，用来确认人物关系、场景可行性与可以进入的私密时刻。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题</h2>
+      <p>关于合作流程、周期与交付物的常见疑问，欢迎进一步与我们沟通。</p>
+    </div>
+    <div class="accordion" id="accordion">
+      <div class="acc-item">
+        <button class="acc-btn" aria-expanded="false">一部企业宣传片的制作周期大概多久？</button>
+        <div class="acc-panel"><p>通常为四到八周。前期策划与脚本约一至两周，拍摄一至三天，后期剪辑与修改约两至三周。马豆影视传媒有限公司会在立项时给出详细排期表，明确每个节点的交付内容。</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" aria-expanded="false">我们只需要剪辑后期，可以单独委托吗？</button>
+        <div class="acc-panel"><p>可以。马豆影视传媒有限公司接受单环节委托，包括素材剪辑、调色、字幕包装与声音设计。请提前提供素材清单与交付规格，我们会评估工作量并给出报价。</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" aria-expanded="false">拍摄前需要客户提供哪些准备？</button>
+        <div class="acc-panel"><p>建议提前确认出镜人员与可拍摄场地，准备必要的道具与资料文件。如果是人物采访，我们会提前完成背景沟通，确保现场表达自然。</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" aria-expanded="false">成片可以用于哪些渠道投放？</button>
+        <div class="acc-panel"><p>在合同范围内，成片可用于官网、社交平台、线下展播与招商演示等渠道。若涉及素材授权或音乐版权，马豆影视传媒有限公司会在交付时说明使用边界。</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" aria-expanded="false">如何开始一次合作？</button>
+        <div class="acc-panel"><p>先提供项目背景、目标受众与预算范围，我们会安排一次线上沟通，随后给出创意方向与制作方案。确认后签署合同并启动前期策划。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>与马豆影视传媒有限公司聊聊你的下一个影像项目</h2>
+      <p>无论是品牌宣传片、微纪录片还是发行合作，我们都乐意在正式立项前，先听听你的想法与困惑。留下需求，团队将在一个工作日内回复。</p>
+      <button class="btn btn-primary" id="openContact">提交项目需求</button>
+      <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>马豆影视传媒有限公司</h3>
+        <p>以导演思维做策划，以工业标准做执行。专注影视制作、品牌视频与发行代理，让真实的内容被更多人看见。</p>
+      </div>
+      <div>
+        <h3>业务导航</h3>
+        <ul>
+          <li><a href="#services">品牌宣传片拍摄</a></li>
+          <li><a href="#services">影视制作与后期</a></li>
+          <li><a href="#works">短片与微纪录片</a></li>
+          <li><a href="#services">发行代理与内容分发</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">公司简介</a></li>
+          <li><a href="#team">主创团队</a></li>
+          <li><a href="#news">制作手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <p>商务合作邮箱：hello@madou-film.cn</p>
+        <p>项目咨询电话：400-800-2026</p>
+        <p>工作室地址：城市文化创意园区 B 座 5 层</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 马豆影视传媒有限公司 保留所有权利</span>
+      <span>影视制作 · 品牌视频 · 发行代理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h2 id="modalTitle">提交项目需求</h2>
+    <p>请填写基本信息，马豆影视传媒有限公司团队会尽快与你联系。</p>
+    <form id="contactForm">
+      <label for="cName">称呼 / 公司</label>
+      <input id="cName" name="name" type="text" required placeholder="例如：张先生 / 品牌部">
+      <label for="cContact">联系方式</label>
+      <input id="cContact" name="contact" type="text" required placeholder="手机号或邮箱">
+      <label for="cDesc">需求描述</label>
+      <textarea id="cDesc" name="desc" rows="4" placeholder="项目类型、期望时长、上线时间"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="closeContact">取消</button>
+        <button type="submit" class="btn btn-primary">提交需求</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 作品筛选与搜索 */
+  var projectList = document.getElementById('projectList');
+  var projects = Array.prototype.slice.call(projectList.querySelectorAll('.project'));
+  var emptyHint = document.getElementById('emptyHint');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('workSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    projects.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var title = (p.getAttribute('data-title') || '') + ' ' + p.textContent;
+      var okCat = (currentFilter === 'all' || cat === currentFilter);
+      var okKw = (!kw || title.toLowerCase().indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选作品');
+    } else {
+      showToast('已显示全部作品');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); showToast('筛选已更新'); }
+  });
+
+  /* 点赞与收藏 */
+  projectList.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var count = parseInt(span.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        span.textContent = count - 1;
+      } else {
+        likeBtn.classList.add('liked');
+        span.textContent = count + 1;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  var accBtns = Array.prototype.slice.call(document.querySelectorAll('.acc-btn'));
+  accBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var isOpen = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+      panel.classList.toggle('open', !isOpen);
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，欢迎分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 联系弹窗 */
+  var modal = document.getElementById('contactModal');
+  var openBtn = document.getElementById('openContact');
+  var closeBtn = document.getElementById('closeContact');
+  function openModal(){ modal.classList.add('open'); document.getElementById('cName').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('需求已提交，我们会尽快与你联系');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "马豆影视传媒有限公司",
+  "url": "https://www.madou-film.cn/",
+  "logo": "https://www.madou-film.cn/logo.png",
+  "description": "马豆影视传媒有限公司专注影视制作、品牌视频、宣传片拍摄与发行代理，提供从创意策划到成片交付的一站式影像服务。",
+  "foundingDate": "2018",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "文化创意园区 B 座 5 层",
+    "addressCountry": "CN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-800-2026",
+    "email": "hello@madou-film.cn",
+    "contactType": "商务合作"
+  },
+  "knowsAbout": ["影视制作", "品牌宣传片拍摄", "微纪录片", "发行代理", "后期剪辑调色"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "马豆影视传媒有限公司官网",
+  "url": "https://www.madou-film.cn/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.madou-film.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
